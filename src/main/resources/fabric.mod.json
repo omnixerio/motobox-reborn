@@ -2,19 +2,18 @@
   "schemaVersion": 1,
   "id": "motobox",
   "version": "${version}",
-  "name": "Motobox",
+  "name": "Motobox Reborn",
   "description": "Minecraft Vehicle Mod",
   "authors": [
     "FoundationGames",
-    "Qboi123",
+    "QboiDev",
     "MincraftEinstein",
     "adamdawoud",
     "C0D3 M4513R"
   ],
   "contact": {
-    "homepage": "https://legacy.curseforge.com/minecraft/mc-mods/motobox",
-    "sources": "https://github.com/Project-Alphaa/Motobox",
-    "issues": "https://github.com/Project-Alphaa/Motobox/issues"
+    "homepage": "https://git.ultreon.dev/omnixerio/motobox-reborn",
+    "sources": "https://git.ultreon.dev/omnixerio/motobox-reborn"
   },
   "license": "MIT",
   "icon": "assets/motobox/icon.png",
@@ -22,13 +21,13 @@
   "accessWidener": "motobox.accesswidener",
   "entrypoints": {
     "main": [
-      "motobox.Motobox"
+      "dev.ultreon.motobox.Motobox"
     ],
     "client": [
-      "motobox.MotoboxClient"
+      "dev.ultreon.motobox.MotoboxClient"
     ],
     "motobox:feature_flags": [
-      "motobox.MotoboxFeatureFlagsRegister"
+      "dev.ultreon.motobox.MotoboxFeatureFlagsRegister"
     ]
   },
   "mixins": [
@@ -48,7 +47,7 @@
   "custom": {
     "modmenu": {
       "links": {
-        "modmenu.discord": "https://discord.gg/the-alpha-server-852655613669277777"
+        "modmenu.discord": "https://discord.gg/WePT9v2CmQ"
       }
     }
   }
