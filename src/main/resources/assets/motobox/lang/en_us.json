@@ -98,5 +98,8 @@
   "attachment.rear.motobox.empty": "ERROR",
   "attachment.front.motobox.empty": "ERROR",
 
-  "dataPack.motobox.caravan.description": "Adds a WIP caravan toi the game."
+  "dataPack.motobox.caravan.description": "Adds a WIP caravan toi the game.",
+  "ufo.key.up": "Move UFO Upwards",
+  "ufo.key.down": "Move UFO Downwards",
+  "category.ufos.ufocontrols": "UFO Controls"
 }

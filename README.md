@@ -1,4 +1,4 @@
-![image](.img/image1.png)
+![image](.img/mod_logo.png)
 
 ![](https://img.shields.io/badge/Mod_Loader-Fabric-6a6a6a?style=for-the-badge&labelColor=272727)
 [![](https://img.shields.io/badge/-Github-6a6a6a?style=for-the-badge&labelColor=272727&logo=github)](https://github.com/Project-Alphaa/Motobox)
@@ -31,7 +31,7 @@ If anyone would like to add the remaining features to the game, feel free to che
 
 ### **🙎‍♂️ Additional Credits**
 - Foundation games (Former Author)
-- ~~Qboi~~ XyperCode (Author)
+- Qboi (Author)
 - MincraftEinstein (Contributor)
 - Jab125 (Contributor)
 - Chumasay (Artist)

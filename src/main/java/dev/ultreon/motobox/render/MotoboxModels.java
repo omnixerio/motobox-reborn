@@ -13,7 +13,7 @@ import dev.ultreon.motobox.vehicle.render.wheel.SteelRimWheelModel;
 import dev.ultreon.motobox.vehicle.render.frame.MotorbikeFrameModel;
 import dev.ultreon.motobox.vehicle.render.frame.RustyCarFrameModel;
 import dev.ultreon.motobox.vehicle.render.frame.TruckFrameModel;
-import motobox.vehicle.render.wheel.*;
+import dev.ultreon.motobox.vehicle.render.wheel.*;
 import net.fabricmc.api.EnvType;
 import net.fabricmc.api.Environment;
 import net.minecraft.client.model.Model;

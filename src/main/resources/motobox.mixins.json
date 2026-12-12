@@ -1,29 +1,29 @@
 {
   "required": true,
   "minVersion": "0.8",
-  "package": "motobox.mixin",
+  "package": "dev.ultreon.motobox.mixin",
   "compatibilityLevel": "JAVA_16",
   "mixins": [
-    "dev.ultreon.motobox.mixin.EnderChestInventoryMixin",
-    "dev.ultreon.motobox.mixin.EntityMixin",
-    "dev.ultreon.motobox.mixin.FeatureFlagsMixin",
-    "dev.ultreon.motobox.mixin.FeatureManagerBuilderMixin",
-    "dev.ultreon.motobox.mixin.ForgingScreenHandlerMixin",
-    "dev.ultreon.motobox.mixin.ScreenHandlerMixin",
-    "dev.ultreon.motobox.mixin.ServerPlayNetworkHandlerMixin"
+    "EnderChestInventoryMixin",
+    "EntityMixin",
+    "FeatureFlagsMixin",
+    "FeatureManagerBuilderMixin",
+    "ForgingScreenHandlerMixin",
+    "ScreenHandlerMixin",
+    "ServerPlayNetworkHandlerMixin"
   ],
   "client": [
-    "dev.ultreon.motobox.mixin.CameraMixin",
-    "dev.ultreon.motobox.mixin.ClientPlayerEntityMixin",
-    "dev.ultreon.motobox.mixin.ClientPlayerInteractionManagerMixin",
-    "dev.ultreon.motobox.mixin.EntityRendererMixin",
-    "dev.ultreon.motobox.mixin.EntityRenderersMixin",
-    "dev.ultreon.motobox.mixin.GameRendererMixin",
-    "dev.ultreon.motobox.mixin.ModelElementDeserializerMixin",
-    "dev.ultreon.motobox.mixin.midnightcontrols.InputHandlersMixin",
-    "dev.ultreon.motobox.mixin.ufo.CameraModifier",
-    "dev.ultreon.motobox.mixin.ufo.InputHandler",
-    "dev.ultreon.motobox.mixin.ufo.PlayerRenderer"
+    "CameraMixin",
+    "ClientPlayerEntityMixin",
+    "ClientPlayerInteractionManagerMixin",
+    "EntityRendererMixin",
+    "EntityRenderersMixin",
+    "GameRendererMixin",
+    "ModelElementDeserializerMixin",
+    "midnightcontrols.InputHandlersMixin",
+    "ufo.CameraModifier",
+    "ufo.InputHandler",
+    "ufo.PlayerRenderer"
   ],
   "injectors": {
     "defaultRequire": 1

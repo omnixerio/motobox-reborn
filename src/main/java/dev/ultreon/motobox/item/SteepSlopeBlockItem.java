@@ -34,7 +34,7 @@ public class SteepSlopeBlockItem extends BlockItem {
         var world = context.getWorld();
         if (world.getBlockState(pos).getBlock() instanceof SteepSlopeBlock) {
             var facing = world.getBlockState(pos).get(Properties.HORIZONTAL_FACING);
-            var playerFacing = context.getPlayerLookDirection();
+            var playerFacing = context.getHorizontalPlayerFacing();
             var vOffset = playerFacing == facing ? Direction.DOWN : playerFacing == facing.getOpposite() ? Direction.UP : null;
             var place = pos.offset(playerFacing);
             if (vOffset != null) place = place.offset(vOffset);

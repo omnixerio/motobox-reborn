@@ -1,7 +1,5 @@
-package dev.ultreon.motobox.vehicle.render.frame;// Made with Blockbench 4.5.2
-// Exported for Minecraft version 1.17 - 1.18 with Mojang mappings
-// Paste this class into your mod and generate all required imports
 
+package dev.ultreon.motobox.vehicle.render.frame;
 
 import dev.ultreon.motobox.Motobox;
 import dev.ultreon.motobox.entity.VehicleEntity;
@@ -13,6 +11,11 @@ import net.minecraft.client.render.entity.model.EntityModel;
 import net.minecraft.client.render.entity.model.EntityModelLayer;
 import net.minecraft.client.util.math.MatrixStack;
 
+/**
+ * Made with Blockbench 4.5.2
+ * Exported for Minecraft version 1.17 - 1.18 with Mojang mappings
+ * Paste this class into your mod and generate all required imports
+ */
 public class RustyCarFrameModel extends EntityModel<VehicleEntity> {
 	// This layer location should be baked with EntityRendererProvider.Context in the entity renderer and passed into this model's constructor
 	public static final EntityModelLayer MODEL_LAYER = new EntityModelLayer(Motobox.id("frame_rusty_car"), "main");

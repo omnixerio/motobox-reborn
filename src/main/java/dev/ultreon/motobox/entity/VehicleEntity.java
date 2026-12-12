@@ -15,7 +15,7 @@ import dev.ultreon.motobox.util.AUtils;
 import dev.ultreon.motobox.util.midnightcontrols.ControllerUtils;
 import dev.ultreon.motobox.util.network.PayloadPackets;
 import dev.ultreon.motobox.vehicle.*;
-import motobox.vehicle.*;
+import dev.ultreon.motobox.vehicle.*;
 import dev.ultreon.motobox.vehicle.attachment.FrontAttachmentType;
 import dev.ultreon.motobox.vehicle.attachment.RearAttachmentType;
 import dev.ultreon.motobox.vehicle.attachment.front.FrontAttachment;

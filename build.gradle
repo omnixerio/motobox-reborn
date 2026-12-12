@@ -107,6 +107,7 @@ java {
 	// if it is present.
 	// If you remove this line, sources will not be generated.
 	withSourcesJar()
+	withJavadocJar()
 }
 
 jar {
@@ -135,5 +136,23 @@ publishing {
 		// Notice: This block does NOT have the same function as the block in the top level.
 		// The repositories here will be used for publishing your artifact, not for
 		// retrieving dependencies.
+
+		maven {
+			name = "UltreonMavenReleases"
+			url = uri("https://maven.ultreon.dev/releases")
+			credentials {
+				username = (findProperty("ultreonmvn.name")).toString()
+				password = (findProperty("ultreonmvn.secret")).toString()
+			}
+		}
+
+		maven {
+			name = "UltreonMavenSnapshots"
+			url = uri("https://maven.ultreon.dev/snapshots")
+			credentials {
+				username = (findProperty("ultreonmvn.name")).toString()
+				password = (findProperty("ultreonmvn.secret")).toString()
+			}
+		}
 	}
 }

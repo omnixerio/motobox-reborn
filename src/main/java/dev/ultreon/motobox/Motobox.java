@@ -13,7 +13,7 @@ import dev.ultreon.motobox.sound.MotoboxSounds;
 import dev.ultreon.motobox.util.AUtils;
 import dev.ultreon.motobox.util.midnightcontrols.ControllerUtils;
 import dev.ultreon.motobox.util.network.PayloadPackets;
-import motobox.item.*;
+import dev.ultreon.motobox.item.*;
 import net.fabricmc.api.ModInitializer;
 import net.fabricmc.fabric.api.event.lifecycle.v1.ServerLifecycleEvents;
 import net.fabricmc.fabric.api.itemgroup.v1.FabricItemGroup;
@@ -31,7 +31,7 @@ import net.minecraft.util.Identifier;
 
 // TODO fix player not rotating when vehicle rotating
 public class Motobox implements ModInitializer {
-    public static final String MOD_ID = "dev/ultreon/motobox";
+    public static final String MOD_ID = "motobox";
 
     public static final ItemGroup GROUP = FabricItemGroup.builder().icon(AUtils::createGroupIcon).entries((enabledFeatures, entries) -> {
         for (Item item : Registries.ITEM) {

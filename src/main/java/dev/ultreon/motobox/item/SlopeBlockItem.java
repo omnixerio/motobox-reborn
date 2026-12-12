@@ -36,7 +36,7 @@ public class SlopeBlockItem extends BlockItem {
         if (world.getBlockState(pos).getBlock() instanceof SlopeBlock) {
             var facing = world.getBlockState(pos).get(Properties.HORIZONTAL_FACING);
             var half = world.getBlockState(pos).get(Properties.BLOCK_HALF);
-            var playerFacing = context.getPlayerLookDirection();
+            var playerFacing = context.getHorizontalPlayerFacing();
             var vOffset = playerFacing == facing && half == BlockHalf.BOTTOM ? Direction.DOWN : playerFacing == facing.getOpposite() && half == BlockHalf.TOP ? Direction.UP : null;
             var place = pos.offset(playerFacing);
             if (vOffset != null) place = place.offset(vOffset);

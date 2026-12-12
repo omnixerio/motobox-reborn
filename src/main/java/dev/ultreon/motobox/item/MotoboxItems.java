@@ -9,7 +9,7 @@ import dev.ultreon.motobox.vehicle.attachment.FrontAttachmentType;
 import dev.ultreon.motobox.vehicle.attachment.RearAttachmentType;
 import dev.ultreon.motobox.vehicle.render.VehicleRenderer;
 import dev.ultreon.motobox.vehicle.render.item.ItemRenderableVehicle;
-import motobox.vehicle.*;
+import dev.ultreon.motobox.vehicle.*;
 import net.fabricmc.api.EnvType;
 import net.fabricmc.api.Environment;
 import net.fabricmc.fabric.api.client.rendering.v1.BuiltinItemRendererRegistry;
