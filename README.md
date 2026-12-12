@@ -10,7 +10,7 @@
 ---
 
 ### **Description**
-Experience a driving simulator where you can fully customize your vehicles, including powered options and a useful trailer, with a range of wheels and engines for practical use. Explore, transport, and race with these vehicles, each modifiable to enhance speed and adaptability to various terrains. This mod also supports controllers via MidnightControls, allowing you to drive with ease using a controller.
+Motobox Reborn is an updated version of Motobox, a mod that adds vehicles with block physics.
 
 **Note:** This is a fork of [Motobox](https://modrinth.com/mod/motobox) which fork of [Automobility](https://modrinth.com/mod/automobility).
 
