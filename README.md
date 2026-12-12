@@ -9,7 +9,7 @@
 ### **📘 Description**
 Experience a driving simulator where you can fully customize your vehicles, including powered options and a useful trailer, with a range of wheels and engines for practical use. Explore, transport, and race with these vehicles, each modifiable to enhance speed and adaptability to various terrains. This mod also supports controllers via MidnightControls, allowing you to drive with ease using a controller.
 
-**Note:** This is a fork of [Automobility](https://modrinth.com/mod/automobility) with our own spin on things, we had permission to do it.
+**Note:** This is a fork of [Motobox](https://modrinth.com/mod/automobility) which fork of [Automobility](https://modrinth.com/mod/automobility).
 
 ![](https://i.imgur.com/j8YAnhl.png)
 
@@ -30,8 +30,9 @@ If anyone would like to add the remaining features to the game, feel free to che
 ![](https://i.imgur.com/j8YAnhl.png)
 
 ### **🙎‍♂️ Additional Credits**
-- Foundation games (Former Author)
-- Qboi (Author)
+- Qboi (Maintainer)
+- AdaOfficial (Author of Motobox)
+- Foundation games (Author of Automobility)
 - MincraftEinstein (Contributor)
 - Jab125 (Contributor)
 - Chumasay (Artist)
