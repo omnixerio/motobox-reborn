@@ -21,9 +21,6 @@ Experience a driving simulator where you can fully customize your vehicles, incl
 <br>
 **A:** Yes, feel free to use this mod in your modpack.
 <br><br>
-**Q:** I have an inquiry about something. Can you help?
-<br>
-**A:** Ask away in the comments or on the Discord server, and we will try our best to respond.
 
 ---
 
