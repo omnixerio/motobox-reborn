@@ -4,7 +4,7 @@
 [![](https://img.shields.io/badge/-Github-6a6a6a?style=for-the-badge&labelColor=272727&logo=github)](https://github.com/Project-Alphaa/Motobox)
 [![](https://img.shields.io/badge/-Curseforge-6a6a6a?style=for-the-badge&labelColor=272727&logo=curseforge)](https://www.curseforge.com/minecraft/mc-mods/motobox)
 [![](https://img.shields.io/badge/-Modrinth-6a6a6a?style=for-the-badge&labelColor=272727&logo=modrinth)](https://modrinth.com/mod/motobox)
-[![](https://img.shields.io/badge/Discord-6a6a6a?style=for-the-badge&labelColor=272727&logo=discord)](https://discord.gg/rtEGCzbZym)
+[![](https://img.shields.io/badge/Discord-6a6a6a?style=for-the-badge&labelColor=272727&logo=discord)](https://discord.gg/WePT9v2CmQ)
 
 ### **📘 Description**
 Experience a driving simulator where you can fully customize your vehicles, including powered options and a useful trailer, with a range of wheels and engines for practical use. Explore, transport, and race with these vehicles, each modifiable to enhance speed and adaptability to various terrains. This mod also supports controllers via MidnightControls, allowing you to drive with ease using a controller.
